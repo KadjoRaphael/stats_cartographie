@@ -316,7 +316,8 @@ La correction est disponible au format Excel.
 Elle vous permettra de vérifier vos calculs, vos graphiques et
 l'interprétation de vos résultats.
 
-👉 [**Télécharger la correction du TD2 (Excel)**](documents/TD2/TD2_Corrige.xlsx)
+👉 [**Télécharger la correction du TD2 (Excel)**](documents/TD2/TD2_corrige.xlsx)
+
 
 > ⚠️ Essayez de réaliser les exercices avant de consulter la correction.
 
