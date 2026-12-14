@@ -13,16 +13,13 @@ nav_order: 6
 
 ## Support de cours
 
-*(lien à ajouter)*
+[Relation Entre Deux Variables Qualitatives (PDF)](documents/TD4/TD4_Relation_entre_deux_variables_qualitatives.pdf)
 
-## Données
+## Données et énoncé
 
-*(lien à ajouter)*
-
-## Énoncé du TD
-
-*(lien ou contenu à ajouter)*
+[TD4 - Relation Entre Deux Variables Qualitatives (exercices)](documents/TD4/TD4.xlsx)
 
 ## Correction
 
-*(à ajouter)*
+[TD4 - Corrigé (au format Excel)](documents/TD4/TD4-corrige.xlsx)
+[TD4 - Corrigé autres méthodes (au format Excel)](documents/TD4/TD4-corrige-autres-methodes.xlsx)
